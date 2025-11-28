@@ -1,0 +1,1014 @@
+عمر حسين|Tuesday_1|Arabic - Grade 6 A
+عمر حسين|Tuesday_0|Arabic - Grade 5 A
+عمر حسين|Monday_1|Arabic - Grade 5 A
+عمر حسين|Monday_2|Arabic - Grade 5 B
+عمر حسين|Monday_0|Arabic - Grade 6 A
+عمر حسين|Monday_5|Arabic - Grade 5 A
+عمر حسين|Monday_3|Arabic - Grade 5 A
+عمر حسين|Wednesday_0|Arabic - Grade 5 B
+عمر حسين|Monday_4|Arabic - Grade 6 A
+عمر حسين|Wednesday_1|Arabic - Grade 6 A
+عمر حسين|Wednesday_2|Arabic - Grade 5 B
+عمر حسين|Wednesday_3|Arabic - Grade 5 B
+عمر حسين|Wednesday_4|Arabic - Grade 5 B
+عمر حسين|Wednesday_5|Arabic - Grade 5 B
+عمر حسين|Sunday_5|Arabic - Grade 5 A
+عمر حسين|Sunday_3|Arabic - Grade 5 B
+عمر حسين|Sunday_4|Arabic - Grade 5 B
+عمر حسين|Sunday_1|Arabic - Grade 5 B
+عمر حسين|Tuesday_5|Arabic - Grade 5 A
+عمر حسين|Tuesday_4|Arabic - Grade 6 A
+عمر حسين|Sunday_2|Arabic - Grade 5 A
+عمر حسين|Tuesday_3|Arabic - Grade 5 B
+عمر حسين|Tuesday_2|Arabic - Grade 5 A
+عمر حسين|Sunday_0|Arabic - Grade 5 A
+عمر حسين|الثلاثاء_3|اللغة العربية - الصف الخامس A
+عمر حسين|الثلاثاء_4|اللغة العربية - الصف السادس A
+عمر حسين|الثلاثاء_5|اللغة العربية - الصف السادس A
+عمر حسين|الأربعاء_0|اللغة العربية - الصف السادس A
+عمر حسين|الأربعاء_3|اللغة العربية - الصف السادس A
+عمر حسين|الأربعاء_1|التربية الإسلامية - الصف السادس A
+عمر حسين|الأربعاء_2|اللغة العربية - الصف الخامس A
+عمر حسين|الثلاثاء_0|اللغة العربية - الصف الخامس A
+عمر حسين|الثلاثاء_1|اللغة العربية - الصف الخامس B
+عمر حسين|الأربعاء_5|اللغة العربية - الصف الخامس A
+عمر حسين|الثلاثاء_2|اللغة العربية - الصف السادس A
+عمر حسين|الأحد_2|اللغة العربية - الصف الخامس B
+عمر حسين|الإثنين_5|اللغة العربية - الصف الخامس A
+عمر حسين|الأحد_1|اللغة العربية - الصف الخامس B
+عمر حسين|الإثنين_4|اللغة العربية - الصف السادس A
+عمر حسين|Thursday_0|Arabic - Grade 6 A
+عمر حسين|الخميس_1|التربية الإسلامية - الصف الخامس A
+عمر حسين|الأحد_0|اللغة العربية - الصف الخامس B
+عمر حسين|الخميس_0|اللغة العربية - الصف السادس A
+عمر حسين|الإثنين_1|اللغة العربية - الصف الخامس A
+عمر حسين|Thursday_3|Arabic - Grade 6 A
+عمر حسين|الإثنين_0|اللغة العربية - الصف الخامس B
+عمر حسين|الأحد_5|اللغة العربية - الصف الخامس B
+عمر حسين|Thursday_4|Arabic - Grade 5 A
+عمر حسين|الأحد_4|اللغة العربية - الصف السادس A
+عمر حسين|الإثنين_3|اللغة العربية - الصف الخامس B
+عمر حسين|Thursday_1|Arabic - Grade 5 B
+عمر حسين|الإثنين_2|اللغة العربية - الصف السادس A
+عمر حسين|Thursday_2|Arabic - Grade 6 A
+عمر حسين|الخميس_3|اللغة العربية - الصف السادس A
+عمر حسين|الخميس_2|اللغة العربية - الصف الخامس A
+صلاح سميح|Tuesday_1|Sports - Grade 6 B
+صلاح سميح|Tuesday_0|Sports - Grade 5 A
+صلاح سميح|الثلاثاء_3|التربية البدنية - الصف التاسع A
+صلاح سميح|Monday_1|Sports - Grade 7 B
+صلاح سميح|Monday_2|Sports - Grade 8 B
+صلاح سميح|الثلاثاء_5|التربية البدنية - الصف السابع B
+صلاح سميح|Monday_0|Sports - Grade 9 B
+صلاح سميح|Monday_5|Sports - Grade 6 A
+صلاح سميح|الأربعاء_0|التربية البدنية - الصف الخامس A
+صلاح سميح|Monday_3|Sports - Grade 8 B
+صلاح سميح|Monday_4|Sports - Grade 9 A
+صلاح سميح|Wednesday_0|Sports - Grade 8 A
+صلاح سميح|Wednesday_1|Sports - Grade 8 A
+صلاح سميح|الأربعاء_4|التربية البدنية - الصف الثامن B
+صلاح سميح|Wednesday_2|Sports - Grade 5 A
+صلاح سميح|الأربعاء_1|التربية البدنية - الصف الثامن A
+صلاح سميح|Wednesday_3|Sports - Grade 7 A
+صلاح سميح|Wednesday_4|Sports - Grade 5 B
+صلاح سميح|Wednesday_5|Sports - Grade 6 B
+صلاح سميح|الثلاثاء_0|التربية البدنية - الصف السادس A
+صلاح سميح|الأربعاء_5|التربية البدنية - الصف السادس A
+صلاح سميح|الإثنين_5|التربية البدنية - الصف السادس B
+صلاح سميح|الأحد_1|التربية البدنية - الصف الخامس A
+صلاح سميح|الإثنين_4|التربية البدنية - الصف السادس A
+صلاح سميح|الأحد_0|التربية البدنية - الصف الخامس A
+صلاح سميح|الخميس_0|التربية البدنية - الصف الخامس B
+صلاح سميح|Thursday_3|Sports - Grade 6 A
+صلاح سميح|الأحد_5|التربية البدنية - الصف الخامس B
+صلاح سميح|الإثنين_0|التربية البدنية - الصف السادس A
+صلاح سميح|Thursday_4|Sports - Grade 7 A
+صلاح سميح|الأحد_4|التربية البدنية - الصف الخامس A
+صلاح سميح|الإثنين_3|التربية البدنية - الصف الخامس A
+صلاح سميح|Thursday_1|Sports - Grade 8 A
+صلاح سميح|الأحد_3|التربية البدنية - الصف التاسع B
+صلاح سميح|الإثنين_2|التربية البدنية - الصف الخامس B
+صلاح سميح|Thursday_2|Sports - Grade 9 A
+صلاح سميح|الخميس_2|التربية البدنية - الصف السادس B
+صلاح سميح|Sunday_5|Sports - Grade 9 B
+صلاح سميح|Sunday_3|Sports - Grade 5 B
+صلاح سميح|Sunday_4|Sports - Grade 6 B
+صلاح سميح|Sunday_1|Sports - Grade 9 A
+صلاح سميح|Tuesday_5|Sports - Grade 7 B
+صلاح سميح|Tuesday_4|Sports - Grade 5 B
+صلاح سميح|Sunday_2|Sports - Grade 9 B
+صلاح سميح|Sunday_0|Sports - Grade 5 A
+صلاح سميح|Tuesday_2|Sports - Grade 6 A
+افنان يوسف|Tuesday_1|English - Grade 5 B
+افنان يوسف|Tuesday_0|English - Grade 6 A
+افنان يوسف|Monday_1|English - Grade 5 B
+افنان يوسف|Monday_2|English - Grade 6 A
+افنان يوسف|Monday_0|English - Grade 5 A
+افنان يوسف|Monday_5|English - Grade 5 B
+افنان يوسف|Monday_3|English - Grade 6 A
+افنان يوسف|Wednesday_0|English - Grade 6 A
+افنان يوسف|Monday_4|English - Grade 5 A
+افنان يوسف|Wednesday_1|English - Grade 5 A
+افنان يوسف|Wednesday_2|English - Grade 5 A
+افنان يوسف|Wednesday_3|English - Grade 5 A
+افنان يوسف|Wednesday_4|English - Grade 5 A
+افنان يوسف|Wednesday_5|English - Grade 5 A
+افنان يوسف|Sunday_5|English - Grade 5 B
+افنان يوسف|Sunday_3|English - Grade 6 A
+افنان يوسف|Sunday_4|English - Grade 5 B
+افنان يوسف|Tuesday_5|English - Grade 5 B
+افنان يوسف|Sunday_1|English - Grade 6 A
+افنان يوسف|Sunday_2|English - Grade 5 B
+افنان يوسف|Tuesday_4|English - Grade 5 B
+افنان يوسف|Tuesday_3|English - Grade 5 A
+افنان يوسف|Sunday_0|English - Grade 5 A
+افنان يوسف|Tuesday_2|English - Grade 6 A
+افنان يوسف|الثلاثاء_3|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الثلاثاء_5|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|الأربعاء_0|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|الأربعاء_3|الفن - الصف السادس A
+افنان يوسف|الأربعاء_4|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الأربعاء_2|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|الثلاثاء_0|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الثلاثاء_1|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|الأربعاء_5|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الثلاثاء_2|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|الإثنين_5|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|الأحد_2|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الأحد_1|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|Thursday_0|English - Grade 6 A
+افنان يوسف|الأحد_0|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|الخميس_1|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الخميس_0|اللغة الإنجليزية - الصف السادس A
+افنان يوسف|الإثنين_1|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|Thursday_3|English - Grade 5 A
+افنان يوسف|الأحد_5|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|الإثنين_0|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|الأحد_4|الفن - الصف الخامس A
+افنان يوسف|الإثنين_3|الفن - الصف الخامس B
+افنان يوسف|Thursday_1|English - Grade 5 B
+افنان يوسف|الأحد_3|اللغة الإنجليزية - الصف الخامس A
+افنان يوسف|الإثنين_2|اللغة الإنجليزية - الصف الخامس B
+افنان يوسف|Thursday_2|English - Grade 5 A
+افنان يوسف|الخميس_3|اللغة الإنجليزية - الصف الخامس A
+محمد حسن|Tuesday_1|Arabic - Grade 6 B
+محمد حسن|Tuesday_0|Arabic - Grade 7 A
+محمد حسن|Monday_1|Arabic - Grade 7 A
+محمد حسن|Monday_2|Arabic - Grade 7 A
+محمد حسن|Monday_0|Arabic - Grade 7 A
+محمد حسن|Monday_5|Arabic - Grade 7 B
+محمد حسن|Monday_3|Arabic - Grade 6 B
+محمد حسن|Wednesday_0|Arabic - Grade 7 B
+محمد حسن|Monday_4|Arabic - Grade 7 B
+محمد حسن|Wednesday_1|Arabic - Grade 7 B
+محمد حسن|Wednesday_2|Arabic - Grade 6 B
+محمد حسن|Wednesday_3|Arabic - Grade 6 B
+محمد حسن|Wednesday_4|Arabic - Grade 7 B
+محمد حسن|Wednesday_5|Arabic - Grade 6 B
+محمد حسن|Sunday_5|Arabic - Grade 6 B
+محمد حسن|Sunday_3|Arabic - Grade 6 B
+محمد حسن|Sunday_4|Arabic - Grade 7 A
+محمد حسن|Sunday_1|Arabic - Grade 6 B
+محمد حسن|Tuesday_5|Arabic - Grade 6 B
+محمد حسن|Tuesday_4|Arabic - Grade 7 B
+محمد حسن|Sunday_2|Arabic - Grade 7 B
+محمد حسن|Tuesday_3|Arabic - Grade 7 A
+محمد حسن|Sunday_0|Arabic - Grade 7 B
+محمد حسن|Tuesday_2|Arabic - Grade 6 B
+محمد حسن|الثلاثاء_3|اللغة العربية - الصف السادس B
+محمد حسن|الثلاثاء_4|اللغة العربية - الصف السابع A
+محمد حسن|الثلاثاء_5|اللغة العربية - الصف السادس B
+محمد حسن|الأربعاء_0|اللغة العربية - الصف السابع A
+محمد حسن|الأربعاء_3|اللغة العربية - الصف السابع A
+محمد حسن|الأربعاء_4|اللغة العربية - الصف السادس B
+محمد حسن|الأربعاء_1|اللغة العربية - الصف السابع A
+محمد حسن|الأربعاء_2|اللغة العربية - الصف السابع B
+محمد حسن|الثلاثاء_0|اللغة العربية - الصف السابع B
+محمد حسن|الثلاثاء_1|اللغة العربية - الصف السابع A
+محمد حسن|الأربعاء_5|اللغة العربية - الصف السابع B
+محمد حسن|الثلاثاء_2|اللغة العربية - الصف السادس B
+محمد حسن|الإثنين_5|اللغة العربية - الصف السابع A
+محمد حسن|الأحد_1|اللغة العربية - الصف السادس B
+محمد حسن|الإثنين_4|اللغة العربية - الصف السابع B
+محمد حسن|Thursday_0|Arabic - Grade 7 B
+محمد حسن|الخميس_1|اللغة العربية - الصف السابع B
+محمد حسن|الأحد_0|اللغة العربية - الصف السابع A
+محمد حسن|الخميس_0|اللغة العربية - الصف السابع A
+محمد حسن|الإثنين_1|اللغة العربية - الصف السادس B
+محمد حسن|Thursday_3|Arabic - Grade 7 B
+محمد حسن|الإثنين_0|اللغة العربية - الصف السابع B
+محمد حسن|الإثنين_3|اللغة العربية - الصف السابع A
+محمد حسن|الأحد_4|اللغة العربية - الصف السادس B
+محمد حسن|Thursday_1|Arabic - Grade 7 A
+محمد حسن|الأحد_3|اللغة العربية - الصف السادس B
+محمد حسن|الإثنين_2|اللغة العربية - الصف السابع B
+محمد حسن|Thursday_2|Arabic - Grade 7 A
+محمد حسن|الخميس_2|اللغة العربية - الصف السابع B
+نوران صبحي|Tuesday_1|Arabic - Grade 8 A
+نوران صبحي|Tuesday_0|Arabic - Grade 8 A
+نوران صبحي|Monday_1|Arabic - Grade 9 A
+نوران صبحي|Monday_2|Arabic - Grade 8 A
+نوران صبحي|Monday_0|Arabic - Grade 8 B
+نوران صبحي|Monday_5|Arabic - Grade 9 B
+نوران صبحي|Monday_3|Arabic - Grade 9 A
+نوران صبحي|Monday_4|Arabic - Grade 8 A
+نوران صبحي|Wednesday_0|Arabic - Grade 8 B
+نوران صبحي|Wednesday_1|Arabic - Grade 8 B
+نوران صبحي|Wednesday_2|Arabic - Grade 9 A
+نوران صبحي|Wednesday_3|Arabic - Grade 8 A
+نوران صبحي|Wednesday_4|Arabic - Grade 8 B
+نوران صبحي|Wednesday_5|Arabic - Grade 9 B
+نوران صبحي|Sunday_5|Arabic - Grade 9 B
+نوران صبحي|Sunday_3|Arabic - Grade 9 A
+نوران صبحي|Sunday_4|Arabic - Grade 8 A
+نوران صبحي|Tuesday_5|Arabic - Grade 9 A
+نوران صبحي|Sunday_1|Arabic - Grade 8 A
+نوران صبحي|Sunday_2|Arabic - Grade 8 B
+نوران صبحي|Tuesday_4|Arabic - Grade 8 B
+نوران صبحي|Tuesday_3|Arabic - Grade 9 A
+نوران صبحي|Tuesday_2|Arabic - Grade 9 B
+نوران صبحي|Sunday_0|Arabic - Grade 9 A
+نوران صبحي|الثلاثاء_3|اللغة العربية - الصف الثامن A
+نوران صبحي|الثلاثاء_4|اللغة العربية - الصف الثامن A
+نوران صبحي|الثلاثاء_5|اللغة العربية - الصف الثامن B
+نوران صبحي|الأربعاء_0|التقنية - الصف الثامن B
+نوران صبحي|الأربعاء_3|اللغة العربية - الصف التاسع B
+نوران صبحي|الأربعاء_4|اللغة العربية - الصف التاسع B
+نوران صبحي|الأربعاء_1|اللغة العربية - الصف التاسع B
+نوران صبحي|الأربعاء_2|اللغة العربية - الصف الثامن A
+نوران صبحي|الثلاثاء_1|اللغة العربية - الصف التاسع B
+نوران صبحي|الأربعاء_5|اللغة العربية - الصف الثامن B
+نوران صبحي|الثلاثاء_2|اللغة العربية - الصف الثامن B
+نوران صبحي|الإثنين_5|اللغة العربية - الصف الثامن B
+نوران صبحي|الأحد_2|اللغة العربية - الصف الثامن A
+نوران صبحي|الأحد_1|اللغة العربية - الصف الثامن B
+نوران صبحي|الإثنين_4|اللغة العربية - الصف الثامن A
+نوران صبحي|Thursday_0|Arabic - Grade 9 A
+نوران صبحي|الأحد_0|اللغة العربية - الصف الثامن B
+نوران صبحي|الخميس_1|اللغة العربية - الصف التاسع A
+نوران صبحي|الخميس_0|اللغة العربية - الصف التاسع B
+نوران صبحي|الإثنين_1|اللغة العربية - الصف الثامن B
+نوران صبحي|Thursday_3|Arabic - Grade 8 A
+نوران صبحي|الأحد_5|اللغة العربية - الصف الثامن A
+نوران صبحي|الإثنين_0|اللغة العربية - الصف التاسع A
+نوران صبحي|Thursday_4|Arabic - Grade 8 A
+نوران صبحي|الأحد_4|اللغة العربية - الصف التاسع B
+نوران صبحي|الإثنين_3|اللغة العربية - الصف التاسع A
+نوران صبحي|Thursday_1|Arabic - Grade 8 B
+نوران صبحي|الإثنين_2|اللغة العربية - الصف التاسع B
+نوران صبحي|Thursday_2|Arabic - Grade 8 A
+نوران صبحي|الخميس_3|اللغة العربية - الصف التاسع A
+نوران صبحي|الخميس_2|اللغة العربية - الصف التاسع A
+علي  محمد|Tuesday_1|English - Grade 7 B
+علي  محمد|Tuesday_0|English - Grade 6 B
+علي  محمد|Monday_1|English - Grade 7 A
+علي  محمد|Monday_2|English - Grade 7 B
+علي  محمد|Monday_0|English - Grade 7 A
+علي  محمد|Monday_5|English - Grade 7 A
+علي  محمد|Monday_3|English - Grade 7 B
+علي  محمد|Monday_4|English - Grade 6 B
+علي  محمد|Wednesday_0|English - Grade 6 B
+علي  محمد|Wednesday_1|English - Grade 6 B
+علي  محمد|Wednesday_2|English - Grade 7 B
+علي  محمد|Wednesday_3|English - Grade 7 A
+علي  محمد|Wednesday_4|English - Grade 7 A
+علي  محمد|Wednesday_5|English - Grade 7 B
+علي  محمد|Sunday_5|English - Grade 7 A
+علي  محمد|Sunday_3|English - Grade 7 A
+علي  محمد|Sunday_4|English - Grade 7 B
+علي  محمد|Sunday_1|English - Grade 7 A
+علي  محمد|Tuesday_5|English - Grade 7 B
+علي  محمد|Sunday_2|English - Grade 6 B
+علي  محمد|Tuesday_4|English - Grade 7 B
+علي  محمد|Tuesday_3|English - Grade 6 B
+علي  محمد|Tuesday_2|English - Grade 7 B
+علي  محمد|Sunday_0|English - Grade 6 B
+علي  محمد|الثلاثاء_3|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الثلاثاء_4|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الثلاثاء_5|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الأربعاء_0|اللغة الإنجليزية - الصف السابع B
+علي  محمد|الأربعاء_3|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الأربعاء_4|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الأربعاء_1|اللغة الإنجليزية - الصف السابع B
+علي  محمد|الأربعاء_2|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الثلاثاء_0|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الثلاثاء_1|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الأربعاء_5|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الثلاثاء_2|اللغة الإنجليزية - الصف السابع B
+علي  محمد|الإثنين_5|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الأحد_2|اللغة الإنجليزية - الصف السابع B
+علي  محمد|الإثنين_4|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الأحد_1|اللغة الإنجليزية - الصف السابع B
+علي  محمد|Thursday_0|English - Grade 6 B
+علي  محمد|الأحد_0|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الخميس_0|اللغة الإنجليزية - الصف السابع A
+علي  محمد|الإثنين_1|اللغة الإنجليزية - الصف السابع A
+علي  محمد|Thursday_3|English - Grade 7 B
+علي  محمد|الإثنين_0|اللغة الإنجليزية - الصف السادس B
+علي  محمد|الأحد_5|اللغة الإنجليزية - الصف السابع A
+علي  محمد|Thursday_4|English - Grade 7 B
+علي  محمد|الأحد_4|اللغة الإنجليزية - الصف السابع B
+علي  محمد|الإثنين_3|اللغة الإنجليزية - الصف السابع B
+علي  محمد|Thursday_1|English - Grade 6 B
+علي  محمد|الأحد_3|اللغة الإنجليزية - الصف السادس B
+علي  محمد|Thursday_2|English - Grade 7 A
+علي  محمد|الخميس_3|اللغة الإنجليزية - الصف السابع B
+حسام الدين|Tuesday_1|English - Grade 8 B
+حسام الدين|Tuesday_0|English - Grade 9 B
+حسام الدين|Monday_1|English - Grade 8 A
+حسام الدين|Monday_2|English - Grade 9 B
+حسام الدين|Monday_0|English - Grade 9 A
+حسام الدين|Monday_5|English - Grade 8 A
+حسام الدين|Monday_3|English - Grade 8 B
+حسام الدين|Wednesday_0|English - Grade 9 B
+حسام الدين|Monday_4|English - Grade 8 B
+حسام الدين|Wednesday_1|English - Grade 9 B
+حسام الدين|Wednesday_2|English - Grade 9 B
+حسام الدين|Wednesday_3|English - Grade 9 A
+حسام الدين|Wednesday_4|English - Grade 9 A
+حسام الدين|Wednesday_5|English - Grade 8 A
+حسام الدين|Sunday_5|English - Grade 9 A
+حسام الدين|Sunday_3|English - Grade 8 B
+حسام الدين|Sunday_4|English - Grade 8 A
+حسام الدين|Sunday_1|English - Grade 8 A
+حسام الدين|Tuesday_5|English - Grade 9 A
+حسام الدين|Sunday_2|English - Grade 9 B
+حسام الدين|Tuesday_4|English - Grade 8 A
+حسام الدين|Tuesday_3|English - Grade 9 B
+حسام الدين|Tuesday_2|English - Grade 9 A
+حسام الدين|Sunday_0|English - Grade 8 B
+حسام الدين|الثلاثاء_3|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الثلاثاء_5|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الأربعاء_0|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الأربعاء_3|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الأربعاء_4|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الأربعاء_1|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الأربعاء_2|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الثلاثاء_0|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|الثلاثاء_1|اللغة الإنجليزية - الصف التاسع B
+حسام الدين|الأربعاء_5|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الثلاثاء_2|اللغة الإنجليزية - الصف التاسع B
+حسام الدين|الأحد_2|الرياضيات - الصف الثامن A
+حسام الدين|الإثنين_5|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|الإثنين_4|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الأحد_1|اللغة الإنجليزية - الصف التاسع B
+حسام الدين|Thursday_0|English - Grade 9 A
+حسام الدين|الخميس_1|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الأحد_0|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|الخميس_0|اللغة الإنجليزية - الصف الثامن A
+حسام الدين|الإثنين_1|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|Thursday_3|English - Grade 8 B
+حسام الدين|الإثنين_0|الرياضيات - الصف الثامن A
+حسام الدين|الأحد_5|اللغة الإنجليزية - الصف التاسع A
+حسام الدين|Thursday_4|English - Grade 8 B
+حسام الدين|الأحد_4|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|الإثنين_3|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|Thursday_1|English - Grade 9 A
+حسام الدين|الأحد_3|اللغة الإنجليزية - الصف الثامن B
+حسام الدين|الإثنين_2|الرياضيات - الصف الثامن B
+حسام الدين|Thursday_2|English - Grade 8 A
+حسام الدين|الخميس_3|اللغة الإنجليزية - الصف التاسع B
+حسام الدين|الخميس_2|اللغة الإنجليزية - الصف التاسع B
+احمد العلي|Tuesday_1|Math - Grade 5 A
+احمد العلي|Tuesday_0|Math - Grade 5 A
+احمد العلي|Monday_1|Math - Grade 6 A
+احمد العلي|Monday_2|Math - Grade 5 A
+احمد العلي|Monday_0|Math - Grade 5 A
+احمد العلي|Monday_5|Math - Grade 5 A
+احمد العلي|Monday_3|Math - Grade 5 B
+احمد العلي|Monday_4|Math - Grade 5 B
+احمد العلي|Wednesday_0|Math - Grade 5 A
+احمد العلي|Wednesday_1|Math - Grade 5 B
+احمد العلي|Wednesday_2|Math - Grade 5 B
+احمد العلي|Wednesday_3|Math - Grade 5 A
+احمد العلي|Wednesday_4|Math - Grade 5 A
+احمد العلي|Wednesday_5|Math - Grade 6 A
+احمد العلي|Sunday_5|Math - Grade 5 A
+احمد العلي|Sunday_3|Math - Grade 6 A
+احمد العلي|Sunday_4|Math - Grade 5 B
+احمد العلي|Tuesday_5|Math - Grade 6 A
+احمد العلي|Sunday_1|Math - Grade 6 A
+احمد العلي|Sunday_2|Math - Grade 5 B
+احمد العلي|Tuesday_4|Math - Grade 5 B
+احمد العلي|Tuesday_3|Math - Grade 5 A
+احمد العلي|Sunday_0|Math - Grade 5 B
+احمد العلي|Tuesday_2|Math - Grade 5 B
+احمد العلي|الثلاثاء_3|الرياضيات - الصف السادس A
+احمد العلي|الثلاثاء_4|الرياضيات - الصف الخامس A
+احمد العلي|الثلاثاء_5|الرياضيات - الصف الخامس A
+احمد العلي|الأربعاء_0|الرياضيات - الصف الخامس A
+احمد العلي|الأربعاء_3|الرياضيات - الصف الخامس B
+احمد العلي|الأربعاء_4|اللغة العربية - الصف الخامس A
+احمد العلي|الأربعاء_1|الرياضيات - الصف الخامس B
+احمد العلي|الثلاثاء_0|الرياضيات - الصف الخامس B
+احمد العلي|الأربعاء_5|الرياضيات - الصف الخامس A
+احمد العلي|الثلاثاء_1|الرياضيات - الصف السادس A
+احمد العلي|الثلاثاء_2|الرياضيات - الصف الخامس A
+احمد العلي|الأحد_2|اللغة العربية - الصف الخامس A
+احمد العلي|الأحد_1|الرياضيات - الصف الخامس A
+احمد العلي|الإثنين_4|الرياضيات - الصف الخامس A
+احمد العلي|Thursday_0|Math - Grade 5 A
+احمد العلي|الأحد_0|الرياضيات - الصف الخامس B
+احمد العلي|الخميس_1|الرياضيات - الصف السادس A
+احمد العلي|الخميس_0|الرياضيات - الصف الخامس B
+احمد العلي|الإثنين_1|الرياضيات - الصف السادس A
+احمد العلي|Thursday_3|Math - Grade 5 A
+احمد العلي|الإثنين_0|اللغة العربية - الصف الخامس A
+احمد العلي|الأحد_5|الرياضيات - الصف السادس A
+احمد العلي|Thursday_4|Math - Grade 6 A
+احمد العلي|الإثنين_3|الرياضيات - الصف الخامس A
+احمد العلي|الأحد_4|الرياضيات - الصف الخامس B
+احمد العلي|Thursday_1|Math - Grade 5 B
+احمد العلي|الأحد_3|الرياضيات - الصف الخامس A
+احمد العلي|الإثنين_2|اللغة العربية - الصف الخامس A
+احمد العلي|Thursday_2|Math - Grade 6 A
+احمد العلي|الخميس_2|الرياضيات - الصف السادس A
+احمد العلي|الخميس_4|الرياضيات - الصف الخامس A
+زياد كامل|Tuesday_1|Math - Grade 7 A
+زياد كامل|Tuesday_0|Math - Grade 7 B
+زياد كامل|Monday_1|Math - Grade 7 B
+زياد كامل|Monday_2|Math - Grade 6 B
+زياد كامل|Monday_0|Math - Grade 6 B
+زياد كامل|Monday_5|Math - Grade 6 B
+زياد كامل|Monday_4|Math - Grade 7 A
+زياد كامل|Wednesday_0|Math - Grade 7 A
+زياد كامل|Wednesday_1|Math - Grade 6 B
+زياد كامل|Wednesday_2|Math - Grade 7 B
+زياد كامل|Wednesday_3|Math - Grade 6 B
+زياد كامل|Wednesday_4|Math - Grade 6 B
+زياد كامل|Wednesday_5|Math - Grade 7 A
+زياد كامل|Sunday_5|Math - Grade 7 B
+زياد كامل|Sunday_3|Math - Grade 7 A
+زياد كامل|Sunday_4|Math - Grade 6 B
+زياد كامل|Tuesday_5|Math - Grade 7 B
+زياد كامل|Sunday_1|Math - Grade 7 B
+زياد كامل|Tuesday_4|Math - Grade 6 B
+زياد كامل|Sunday_2|Math - Grade 7 A
+زياد كامل|Tuesday_3|Math - Grade 7 B
+زياد كامل|Sunday_0|Math - Grade 7 A
+زياد كامل|Tuesday_2|Math - Grade 7 A
+زياد كامل|الثلاثاء_3|الرياضيات - الصف السادس B
+زياد كامل|الثلاثاء_4|الرياضيات - الصف السابع B
+زياد كامل|الثلاثاء_5|التقنية - الصف السابع A
+زياد كامل|الأربعاء_0|الرياضيات - الصف السادس B
+زياد كامل|الأربعاء_4|الرياضيات - الصف السابع A
+زياد كامل|الأربعاء_2|الرياضيات - الصف السابع B
+زياد كامل|الثلاثاء_0|الرياضيات - الصف السادس B
+زياد كامل|الأربعاء_5|الرياضيات - الصف السادس B
+زياد كامل|الثلاثاء_2|الرياضيات - الصف السابع A
+زياد كامل|الأحد_2|الرياضيات - الصف السابع A
+زياد كامل|الإثنين_5|الرياضيات - الصف السادس B
+زياد كامل|الأحد_1|التقنية - الصف السابع A
+زياد كامل|الإثنين_4|الرياضيات - الصف السابع B
+زياد كامل|Thursday_0|Math - Grade 7 A
+زياد كامل|الأحد_0|التقنية - الصف السادس B
+زياد كامل|الخميس_1|الرياضيات - الصف السادس B
+زياد كامل|الإثنين_1|الرياضيات - الصف السابع A
+زياد كامل|Thursday_3|Math - Grade 7 B
+زياد كامل|الأحد_5|الرياضيات - الصف السادس B
+زياد كامل|الإثنين_3|الرياضيات - الصف السادس B
+زياد كامل|الأحد_4|الرياضيات - الصف السابع A
+زياد كامل|Thursday_1|Math - Grade 6 B
+زياد كامل|الإثنين_2|الرياضيات - الصف السابع A
+زياد كامل|Thursday_2|Math - Grade 6 B
+زياد كامل|الخميس_3|الرياضيات - الصف السابع A
+زياد كامل|الخميس_2|الرياضيات - الصف السابع B
+زياد كامل|الخميس_4|الرياضيات - الصف السابع B
+نادية فارس|Tuesday_1|Math - Grade 9 A
+نادية فارس|Tuesday_0|Math - Grade 8 B
+نادية فارس|Monday_1|Math - Grade 9 B
+نادية فارس|Monday_2|Math - Grade 8 B
+نادية فارس|Monday_0|Math - Grade 8 B
+نادية فارس|Monday_5|Math - Grade 8 B
+نادية فارس|Monday_3|Math - Grade 8 B
+نادية فارس|Wednesday_0|Math - Grade 8 A
+نادية فارس|Monday_4|Math - Grade 9 B
+نادية فارس|Wednesday_1|Math - Grade 9 A
+نادية فارس|Wednesday_2|Math - Grade 9 A
+نادية فارس|Wednesday_3|Math - Grade 9 B
+نادية فارس|Wednesday_4|Math - Grade 8 B
+نادية فارس|Wednesday_5|Math - Grade 8 A
+نادية فارس|Sunday_5|Math - Grade 8 B
+نادية فارس|Sunday_3|Math - Grade 9 B
+نادية فارس|Sunday_4|Math - Grade 9 A
+نادية فارس|Sunday_1|Math - Grade 9 B
+نادية فارس|Tuesday_5|Math - Grade 8 A
+نادية فارس|Tuesday_4|Math - Grade 9 A
+نادية فارس|Sunday_2|Math - Grade 9 A
+نادية فارس|Tuesday_3|Math - Grade 8 A
+نادية فارس|Sunday_0|Math - Grade 8 A
+نادية فارس|Tuesday_2|Math - Grade 8 B
+نادية فارس|الثلاثاء_3|الرياضيات - الصف الثامن B
+نادية فارس|الثلاثاء_4|الرياضيات - الصف الثامن A
+نادية فارس|الأربعاء_0|الرياضيات - الصف التاسع B
+نادية فارس|الأربعاء_3|الرياضيات - الصف التاسع A
+نادية فارس|الأربعاء_4|الرياضيات - الصف التاسع A
+نادية فارس|الأربعاء_1|الرياضيات - الصف التاسع A
+نادية فارس|الأربعاء_2|الرياضيات - الصف الثامن B
+نادية فارس|الثلاثاء_0|الرياضيات - الصف التاسع A
+نادية فارس|الثلاثاء_1|الرياضيات - الصف الثامن B
+نادية فارس|الأربعاء_5|الرياضيات - الصف الثامن B
+نادية فارس|الثلاثاء_2|الرياضيات - الصف الثامن A
+نادية فارس|الإثنين_5|الرياضيات - الصف الثامن A
+نادية فارس|الإثنين_4|الرياضيات - الصف التاسع A
+نادية فارس|الأحد_1|الرياضيات - الصف التاسع B
+نادية فارس|Thursday_0|Math - Grade 8 A
+نادية فارس|الخميس_1|الرياضيات - الصف التاسع B
+نادية فارس|الخميس_0|الرياضيات - الصف التاسع A
+نادية فارس|الإثنين_1|الرياضيات - الصف التاسع B
+نادية فارس|Thursday_3|Math - Grade 9 A
+نادية فارس|الإثنين_0|الرياضيات - الصف الثامن B
+نادية فارس|الأحد_5|الرياضيات - الصف الثامن B
+نادية فارس|Thursday_4|Math - Grade 8 A
+نادية فارس|الإثنين_3|الرياضيات - الصف الثامن A
+نادية فارس|الأحد_4|الرياضيات - الصف الثامن A
+نادية فارس|Thursday_1|Math - Grade 9 A
+نادية فارس|الأحد_3|الرياضيات - الصف التاسع A
+نادية فارس|الإثنين_2|الرياضيات - الصف الثامن B
+نادية فارس|Thursday_2|Math - Grade 8 B
+نادية فارس|الخميس_2|الرياضيات - الصف الثامن B
+لينا خالد|Tuesday_1|Science - Grade 6 A
+لينا خالد|Tuesday_0|Science - Grade 5 B
+لينا خالد|Monday_1|Science - Grade 5 B
+لينا خالد|Monday_2|Science - Grade 5 B
+لينا خالد|Monday_0|Science - Grade 5 A
+لينا خالد|Monday_5|Science - Grade 5 A
+لينا خالد|Monday_3|Science - Grade 5 B
+لينا خالد|Wednesday_0|Science - Grade 5 A
+لينا خالد|Monday_4|Science - Grade 6 A
+لينا خالد|Wednesday_1|Science - Grade 5 B
+لينا خالد|Wednesday_2|Science - Grade 5 A
+لينا خالد|Wednesday_3|Science - Grade 6 A
+لينا خالد|Wednesday_4|Science - Grade 5 B
+لينا خالد|Wednesday_5|Science - Grade 6 B
+لينا خالد|Sunday_5|Science - Grade 6 A
+لينا خالد|Sunday_3|Science - Grade 5 A
+لينا خالد|Sunday_4|Science - Grade 5 B
+لينا خالد|Tuesday_5|Science - Grade 6 B
+لينا خالد|Sunday_1|Science - Grade 5 B
+لينا خالد|Sunday_2|Science - Grade 6 A
+لينا خالد|Tuesday_4|Science - Grade 5 A
+لينا خالد|Tuesday_3|Science - Grade 6 A
+لينا خالد|Tuesday_2|Science - Grade 5 A
+لينا خالد|Sunday_0|Science - Grade 6 A
+لينا خالد|الثلاثاء_3|العلوم - الصف الخامس B
+لينا خالد|الثلاثاء_4|العلوم - الصف السادس B
+لينا خالد|الأربعاء_0|اللغة الإنجليزية - الصف السادس A
+لينا خالد|الأربعاء_3|العلوم - الصف الخامس A
+لينا خالد|الأربعاء_4|العلوم - الصف الخامس A
+لينا خالد|الأربعاء_1|العلوم - الصف السادس A
+لينا خالد|الأربعاء_2|العلوم - الصف السادس B
+لينا خالد|الثلاثاء_1|العلوم - الصف السادس B
+لينا خالد|الثلاثاء_2|العلوم - الصف السادس A
+لينا خالد|الأحد_2|العلوم - الصف الخامس A
+لينا خالد|الإثنين_5|العلوم - الصف الخامس A
+لينا خالد|الإثنين_4|العلوم - الصف السادس A
+لينا خالد|الأحد_1|العلوم - الصف السادس A
+لينا خالد|Thursday_0|Science - Grade 5 B
+لينا خالد|الخميس_1|العلوم - الصف الخامس A
+لينا خالد|الأحد_0|العلوم - الصف الخامس A
+لينا خالد|الإثنين_1|العلوم - الصف الخامس B
+لينا خالد|Thursday_3|Science - Grade 6 B
+لينا خالد|الإثنين_0|اللغة الإنجليزية - الصف السادس A
+لينا خالد|الأحد_5|العلوم - الصف الخامس A
+لينا خالد|Thursday_4|Science - Grade 5 B
+لينا خالد|الأحد_4|العلوم - الصف الخامس B
+لينا خالد|Thursday_1|Science - Grade 6 A
+لينا خالد|الإثنين_2|العلوم - الصف السادس B
+لينا خالد|الأحد_3|العلوم - الصف الخامس B
+لينا خالد|Thursday_2|Science - Grade 5 A
+لينا خالد|الخميس_3|العلوم - الصف الخامس B
+لينا خالد|الخميس_2|العلوم - الصف الخامس B
+لينا خالد|الخميس_4|العلوم - الصف الخامس B
+خالد ابراهيم|Tuesday_1|Science - Grade 7 B
+خالد ابراهيم|Tuesday_0|Science - Grade 7 B
+خالد ابراهيم|الثلاثاء_3|العلوم - الصف السابع B
+خالد ابراهيم|Monday_1|Science - Grade 7 A
+خالد ابراهيم|Monday_2|Science - Grade 7 B
+خالد ابراهيم|Monday_0|Science - Grade 8 A
+خالد ابراهيم|Monday_5|Science - Grade 7 B
+خالد ابراهيم|الأربعاء_0|العلوم - الصف السابع B
+خالد ابراهيم|Monday_3|Science - Grade 7 A
+خالد ابراهيم|Wednesday_0|Science - Grade 8 A
+خالد ابراهيم|Monday_4|Science - Grade 7 A
+خالد ابراهيم|Wednesday_1|Science - Grade 7 B
+خالد ابراهيم|الأربعاء_4|العلوم - الصف السابع B
+خالد ابراهيم|Wednesday_2|Science - Grade 7 B
+خالد ابراهيم|الأربعاء_1|العلوم - الصف الثامن A
+خالد ابراهيم|Wednesday_3|Science - Grade 7 A
+خالد ابراهيم|الأربعاء_2|العلوم - الصف السابع A
+خالد ابراهيم|Wednesday_4|Science - Grade 8 A
+خالد ابراهيم|Wednesday_5|Science - Grade 7 A
+خالد ابراهيم|الثلاثاء_0|العلوم - الصف السابع B
+خالد ابراهيم|الأربعاء_5|العلوم - الصف السابع A
+خالد ابراهيم|الأحد_2|العلوم - الصف السابع A
+خالد ابراهيم|Thursday_0|Science - Grade 8 A
+خالد ابراهيم|الأحد_0|العلوم - الصف السابع B
+خالد ابراهيم|الخميس_0|العلوم - الصف السابع B
+خالد ابراهيم|الإثنين_1|العلوم - الصف الثامن A
+خالد ابراهيم|Thursday_3|Science - Grade 7 A
+خالد ابراهيم|الأحد_5|العلوم - الصف السابع B
+خالد ابراهيم|الإثنين_0|العلوم - الصف السابع A
+خالد ابراهيم|Thursday_4|Science - Grade 7 B
+خالد ابراهيم|الإثنين_3|العلوم - الصف الثامن A
+خالد ابراهيم|Thursday_1|Science - Grade 7 B
+خالد ابراهيم|الأحد_3|العلوم - الصف الثامن A
+خالد ابراهيم|الإثنين_2|العلوم - الصف السابع A
+خالد ابراهيم|Thursday_2|Science - Grade 7 A
+خالد ابراهيم|الخميس_3|العلوم - الصف الثامن A
+خالد ابراهيم|الخميس_2|العلوم - الصف السابع A
+خالد ابراهيم|الخميس_4|العلوم - الصف الثامن A
+خالد ابراهيم|Sunday_5|Science - Grade 7 A
+خالد ابراهيم|Sunday_3|Science - Grade 8 A
+خالد ابراهيم|Sunday_4|Science - Grade 7 B
+خالد ابراهيم|Tuesday_5|Science - Grade 7 A
+خالد ابراهيم|Sunday_1|Science - Grade 7 A
+خالد ابراهيم|Tuesday_4|Science - Grade 8 A
+خالد ابراهيم|Sunday_2|Science - Grade 7 B
+خالد ابراهيم|Tuesday_3|Science - Grade 8 A
+خالد ابراهيم|Sunday_0|Science - Grade 8 A
+خالد ابراهيم|Tuesday_2|Science - Grade 7 B
+بسام علي|Tuesday_1|Social Studies - Grade 7 A
+بسام علي|Tuesday_0|Social Studies - Grade 6 B
+بسام علي|Monday_1|Social Studies - Grade 5 A
+بسام علي|Monday_0|Social Studies - Grade 6 B
+بسام علي|Monday_5|Social Studies - Grade 6 A
+بسام علي|Monday_3|Social Studies - Grade 7 A
+بسام علي|Wednesday_0|Social Studies - Grade 5 B
+بسام علي|Monday_4|Social Studies - Grade 6 A
+بسام علي|Wednesday_1|Social Studies - Grade 5 A
+بسام علي|Wednesday_2|Social Studies - Grade 5 B
+بسام علي|Wednesday_3|Social Studies - Grade 6 B
+بسام علي|Wednesday_4|Social Studies - Grade 5 A
+بسام علي|Wednesday_5|Social Studies - Grade 5 B
+بسام علي|Sunday_5|Social Studies - Grade 6 B
+بسام علي|Sunday_3|Social Studies - Grade 5 B
+بسام علي|Sunday_4|Social Studies - Grade 7 A
+بسام علي|Sunday_1|Social Studies - Grade 6 A
+بسام علي|Tuesday_5|Social Studies - Grade 5 B
+بسام علي|Tuesday_4|Social Studies - Grade 5 A
+بسام علي|Sunday_2|Social Studies - Grade 6 A
+بسام علي|Tuesday_3|Social Studies - Grade 6 A
+بسام علي|Tuesday_2|Social Studies - Grade 7 A
+بسام علي|Sunday_0|Social Studies - Grade 5 B
+بسام علي|الثلاثاء_3|الدراسات الاجتماعية - الصف الخامس B
+بسام علي|الثلاثاء_4|الدراسات الاجتماعية - الصف الخامس A
+بسام علي|الثلاثاء_5|الدراسات الاجتماعية - الصف السابع A
+بسام علي|الأربعاء_0|الدراسات الاجتماعية - الصف السادس B
+بسام علي|الأربعاء_3|الدراسات الاجتماعية - الصف السادس A
+بسام علي|الأربعاء_4|الدراسات الاجتماعية - الصف الخامس A
+بسام علي|الأربعاء_1|الدراسات الاجتماعية - الصف الخامس A
+بسام علي|الأربعاء_2|الدراسات الاجتماعية - الصف السادس A
+بسام علي|الثلاثاء_0|الدراسات الاجتماعية - الصف السادس B
+بسام علي|الثلاثاء_1|الدراسات الاجتماعية - الصف السابع A
+بسام علي|الأربعاء_5|الدراسات الاجتماعية - الصف الخامس B
+بسام علي|الأحد_2|العلوم - الصف السادس A
+بسام علي|الإثنين_5|الدراسات الاجتماعية - الصف الخامس B
+بسام علي|الأحد_1|الدراسات الاجتماعية - الصف السادس A
+بسام علي|الإثنين_4|الدراسات الاجتماعية - الصف السابع A
+بسام علي|Thursday_0|Social Studies - Grade 7 A
+بسام علي|الأحد_0|الدراسات الاجتماعية - الصف السادس A
+بسام علي|الخميس_1|الدراسات الاجتماعية - الصف الخامس B
+بسام علي|الخميس_0|الدراسات الاجتماعية - الصف السادس B
+بسام علي|الإثنين_1|العلوم - الصف الخامس A
+بسام علي|Thursday_3|Social Studies - Grade 5 B
+بسام علي|الإثنين_0|الدراسات الاجتماعية - الصف السادس A
+بسام علي|Thursday_4|Social Studies - Grade 6 A
+بسام علي|الإثنين_3|الدراسات الاجتماعية - الصف الخامس A
+بسام علي|Thursday_1|Social Studies - Grade 5 A
+بسام علي|الإثنين_2|الدراسات الاجتماعية - الصف الخامس A
+بسام علي|Thursday_2|Social Studies - Grade 5 B
+بسام علي|الخميس_3|الدراسات الاجتماعية - الصف السادس B
+بسام علي|الخميس_2|الدراسات الاجتماعية - الصف الخامس B
+بسام علي|الخميس_4|الدراسات الاجتماعية - الصف الخامس A
+ريماس احمد|Tuesday_1|Social Studies - Grade 9 B
+ريماس احمد|Tuesday_0|Social Studies - Grade 9 A
+ريماس احمد|Monday_1|Social Studies - Grade 8 B
+ريماس احمد|الثلاثاء_4|الدراسات الاجتماعية - الصف الثامن B
+ريماس احمد|Monday_2|Social Studies - Grade 9 B
+ريماس احمد|الثلاثاء_5|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|Monday_0|Social Studies - Grade 7 B
+ريماس احمد|Monday_5|Social Studies - Grade 7 B
+ريماس احمد|Monday_3|Social Studies - Grade 8 A
+ريماس احمد|Monday_4|Social Studies - Grade 8 B
+ريماس احمد|Wednesday_0|Social Studies - Grade 9 A
+ريماس احمد|الأربعاء_3|الدراسات الاجتماعية - الصف الثامن B
+ريماس احمد|Wednesday_1|Social Studies - Grade 8 B
+ريماس احمد|Wednesday_2|Social Studies - Grade 9 A
+ريماس احمد|الأربعاء_1|الدراسات الاجتماعية - الصف الثامن B
+ريماس احمد|Wednesday_3|Social Studies - Grade 7 B
+ريماس احمد|الأربعاء_2|الدراسات الاجتماعية - الصف التاسع B
+ريماس احمد|Wednesday_4|Social Studies - Grade 9 B
+ريماس احمد|Wednesday_5|Social Studies - Grade 9 A
+ريماس احمد|الثلاثاء_0|الدراسات الاجتماعية - الصف الثامن A
+ريماس احمد|الثلاثاء_1|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|الثلاثاء_2|الدراسات الاجتماعية - الصف التاسع A
+ريماس احمد|الإثنين_5|الدراسات الاجتماعية - الصف التاسع A
+ريماس احمد|الأحد_1|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|الإثنين_4|الدراسات الاجتماعية - الصف الثامن B
+ريماس احمد|Thursday_0|Social Studies - Grade 8 B
+ريماس احمد|الخميس_1|الدراسات الاجتماعية - الصف الثامن A
+ريماس احمد|الأحد_0|الدراسات الاجتماعية - الصف الثامن A
+ريماس احمد|الإثنين_1|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|Thursday_3|Social Studies - Grade 7 B
+ريماس احمد|الإثنين_0|الدراسات الاجتماعية - الصف الثامن A
+ريماس احمد|Thursday_4|Social Studies - Grade 8 B
+ريماس احمد|الأحد_4|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|الإثنين_3|الدراسات الاجتماعية - الصف الثامن B
+ريماس احمد|Thursday_1|Social Studies - Grade 8 A
+ريماس احمد|الإثنين_2|الدراسات الاجتماعية - الصف التاسع B
+ريماس احمد|Thursday_2|Social Studies - Grade 9 A
+ريماس احمد|الخميس_3|الدراسات الاجتماعية - الصف السابع B
+ريماس احمد|Sunday_5|Social Studies - Grade 8 A
+ريماس احمد|Sunday_3|Social Studies - Grade 9 B
+ريماس احمد|Sunday_4|Social Studies - Grade 8 B
+ريماس احمد|Sunday_1|Social Studies - Grade 9 B
+ريماس احمد|Tuesday_5|Social Studies - Grade 8 A
+ريماس احمد|Sunday_2|Social Studies - Grade 9 A
+ريماس احمد|Tuesday_4|Social Studies - Grade 9 B
+ريماس احمد|Tuesday_3|Social Studies - Grade 8 B
+ريماس احمد|Tuesday_2|Social Studies - Grade 7 B
+ريماس احمد|Sunday_0|Social Studies - Grade 9 A
+مها مصطفى|Tuesday_1|Science - Grade 9 A
+مها مصطفى|Tuesday_0|Science - Grade 8 B
+مها مصطفى|الثلاثاء_3|العلوم - الصف الثامن B
+مها مصطفى|Monday_1|Science - Grade 8 B
+مها مصطفى|الثلاثاء_4|العلوم - الصف الثامن B
+مها مصطفى|Monday_2|Science - Grade 9 A
+مها مصطفى|الثلاثاء_5|العلوم - الصف التاسع B
+مها مصطفى|Monday_0|Science - Grade 9 A
+مها مصطفى|الأربعاء_0|العلوم - الصف الثامن B
+مها مصطفى|Monday_3|Science - Grade 9 B
+مها مصطفى|Monday_4|Science - Grade 9 A
+مها مصطفى|Wednesday_0|Science - Grade 9 A
+مها مصطفى|الأربعاء_3|العلوم - الصف التاسع B
+مها مصطفى|Wednesday_1|Science - Grade 9 B
+مها مصطفى|الأربعاء_4|العلوم - الصف التاسع A
+مها مصطفى|Wednesday_2|Science - Grade 8 B
+مها مصطفى|الأربعاء_2|العلوم - الصف التاسع A
+مها مصطفى|Wednesday_4|Science - Grade 9 B
+مها مصطفى|Wednesday_5|Science - Grade 9 A
+مها مصطفى|الثلاثاء_0|العلوم - الصف التاسع B
+مها مصطفى|الثلاثاء_1|العلوم - الصف التاسع A
+مها مصطفى|الأحد_2|العلوم - الصف الثامن B
+مها مصطفى|الإثنين_4|العلوم - الصف الثامن B
+مها مصطفى|الأحد_1|العلوم - الصف التاسع A
+مها مصطفى|Thursday_0|Science - Grade 8 B
+مها مصطفى|الأحد_0|العلوم - الصف الثامن B
+مها مصطفى|الخميس_0|العلوم - الصف الثامن B
+مها مصطفى|الإثنين_1|العلوم - الصف التاسع A
+مها مصطفى|Thursday_3|Science - Grade 9 A
+مها مصطفى|الإثنين_0|العلوم - الصف التاسع B
+مها مصطفى|الأحد_5|العلوم - الصف التاسع B
+مها مصطفى|Thursday_4|Science - Grade 9 A
+مها مصطفى|Thursday_1|Science - Grade 9 B
+مها مصطفى|الأحد_3|العلوم - الصف التاسع A
+مها مصطفى|الإثنين_2|العلوم - الصف التاسع A
+مها مصطفى|Sunday_3|Science - Grade 8 B
+مها مصطفى|Sunday_4|Science - Grade 8 B
+مها مصطفى|Sunday_1|Science - Grade 9 A
+مها مصطفى|Tuesday_5|Science - Grade 8 B
+مها مصطفى|Tuesday_4|Science - Grade 9 B
+مها مصطفى|Sunday_2|Science - Grade 8 B
+مها مصطفى|Tuesday_3|Science - Grade 9 A
+مها مصطفى|Sunday_0|Science - Grade 9 B
+مها مصطفى|Tuesday_2|Science - Grade 8 B
+سارة احمد|Tuesday_1|Islamic Education - Grade 5 A
+سارة احمد|Tuesday_0|Islamic Education - Grade 6 A
+سارة احمد|Monday_1|Islamic Education - Grade 6 B
+سارة احمد|Monday_2|Islamic Education - Grade 6 A
+سارة احمد|Monday_0|Islamic Education - Grade 5 B
+سارة احمد|Monday_5|Islamic Education - Grade 5 B
+سارة احمد|Monday_3|Islamic Education - Grade 6 A
+سارة احمد|Monday_4|Islamic Education - Grade 7 A
+سارة احمد|Wednesday_0|Islamic Education - Grade 6 B
+سارة احمد|Wednesday_1|Islamic Education - Grade 6 A
+سارة احمد|Wednesday_2|Islamic Education - Grade 6 A
+سارة احمد|Wednesday_3|Islamic Education - Grade 5 A
+سارة احمد|Wednesday_4|Islamic Education - Grade 7 A
+سارة احمد|Wednesday_5|Islamic Education - Grade 5 A
+سارة احمد|Sunday_5|Islamic Education - Grade 5 B
+سارة احمد|Sunday_3|Islamic Education - Grade 5 B
+سارة احمد|Sunday_4|Islamic Education - Grade 5 A
+سارة احمد|Sunday_1|Islamic Education - Grade 6 B
+سارة احمد|Tuesday_5|Islamic Education - Grade 5 A
+سارة احمد|Sunday_2|Islamic Education - Grade 6 B
+سارة احمد|Tuesday_4|Islamic Education - Grade 7 A
+سارة احمد|Tuesday_3|Islamic Education - Grade 6 B
+سارة احمد|Sunday_0|Islamic Education - Grade 6 A
+سارة احمد|Tuesday_2|Islamic Education - Grade 6 B
+سارة احمد|الثلاثاء_3|التربية الإسلامية - الصف الخامس A
+سارة احمد|الثلاثاء_4|التربية الإسلامية - الصف السادس A
+سارة احمد|الثلاثاء_5|التربية الإسلامية - الصف الخامس B
+سارة احمد|الأربعاء_0|التربية الإسلامية - الصف السابع A
+سارة احمد|الأربعاء_3|التربية الإسلامية - الصف الخامس A
+سارة احمد|الأربعاء_1|التربية الإسلامية - الصف السادس B
+سارة احمد|الثلاثاء_0|التربية الإسلامية - الصف السابع A
+سارة احمد|الأربعاء_5|التربية الإسلامية - الصف الخامس B
+سارة احمد|الثلاثاء_1|التربية الإسلامية - الصف السادس A
+سارة احمد|الثلاثاء_2|التربية الإسلامية - الصف الخامس B
+سارة احمد|الإثنين_5|اللغة الإنجليزية - الصف الخامس A
+سارة احمد|الأحد_2|اللغة الإنجليزية - الصف الخامس B
+سارة احمد|الأحد_1|التربية الإسلامية - الصف الخامس B
+سارة احمد|الإثنين_4|التربية الإسلامية - الصف الخامس B
+سارة احمد|Thursday_0|Islamic Education - Grade 6 A
+سارة احمد|الأحد_0|التربية الإسلامية - الصف السادس B
+سارة احمد|الخميس_0|التربية الإسلامية - الصف الخامس A
+سارة احمد|الإثنين_1|التربية الإسلامية - الصف السادس A
+سارة احمد|Thursday_3|Islamic Education - Grade 5 B
+سارة احمد|الإثنين_0|التربية الإسلامية - الصف السادس B
+سارة احمد|الأحد_5|التربية الإسلامية - الصف السابع A
+سارة احمد|Thursday_4|Islamic Education - Grade 7 A
+سارة احمد|الأحد_4|اللغة الإنجليزية - الصف الخامس A
+سارة احمد|الإثنين_3|التربية الإسلامية - الصف السادس A
+سارة احمد|Thursday_1|Islamic Education - Grade 6 A
+سارة احمد|الإثنين_2|التربية الإسلامية - الصف الخامس A
+سارة احمد|الأحد_3|التربية الإسلامية - الصف السادس A
+سارة احمد|Thursday_2|Islamic Education - Grade 5 B
+سارة احمد|الخميس_3|التربية الإسلامية - الصف الخامس B
+سارة احمد|الخميس_2|التربية الإسلامية - الصف الخامس A
+سارة احمد|الخميس_4|التربية الإسلامية - الصف السادس A
+هدى محمود|Tuesday_1|Islamic Education - Grade 8 B
+هدى محمود|Tuesday_0|Islamic Education - Grade 8 A
+هدى محمود|Monday_1|Islamic Education - Grade 7 B
+هدى محمود|Monday_2|Islamic Education - Grade 9 A
+هدى محمود|Monday_0|Islamic Education - Grade 9 B
+هدى محمود|Monday_5|Islamic Education - Grade 9 B
+هدى محمود|Monday_3|Islamic Education - Grade 7 B
+هدى محمود|Monday_4|Islamic Education - Grade 9 B
+هدى محمود|Wednesday_0|Islamic Education - Grade 8 B
+هدى محمود|Wednesday_1|Islamic Education - Grade 8 A
+هدى محمود|Wednesday_2|Islamic Education - Grade 8 A
+هدى محمود|Wednesday_3|Islamic Education - Grade 8 B
+هدى محمود|Wednesday_4|Islamic Education - Grade 7 B
+هدى محمود|Wednesday_5|Islamic Education - Grade 8 B
+هدى محمود|Sunday_5|Islamic Education - Grade 9 A
+هدى محمود|Sunday_3|Islamic Education - Grade 8 A
+هدى محمود|Sunday_4|Islamic Education - Grade 9 A
+هدى محمود|Sunday_1|Islamic Education - Grade 8 B
+هدى محمود|Tuesday_5|Islamic Education - Grade 9 B
+هدى محمود|Sunday_2|Islamic Education - Grade 8 A
+هدى محمود|Tuesday_4|Islamic Education - Grade 9 B
+هدى محمود|Tuesday_3|Islamic Education - Grade 9 A
+هدى محمود|Tuesday_2|Islamic Education - Grade 8 A
+هدى محمود|Sunday_0|Islamic Education - Grade 9 B
+هدى محمود|الأربعاء_0|التربية الإسلامية - الصف الثامن A
+هدى محمود|الأربعاء_3|التربية الإسلامية - الصف التاسع A
+هدى محمود|الأربعاء_4|التربية الإسلامية - الصف السابع B
+هدى محمود|الأربعاء_1|التربية الإسلامية - الصف التاسع B
+هدى محمود|الثلاثاء_0|التربية الإسلامية - الصف التاسع B
+هدى محمود|الثلاثاء_1|التربية الإسلامية - الصف الثامن A
+هدى محمود|الثلاثاء_2|التربية الإسلامية - الصف التاسع B
+هدى محمود|الأحد_2|التربية الإسلامية - الصف التاسع B
+هدى محمود|الإثنين_5|التربية الإسلامية - الصف التاسع B
+هدى محمود|الأحد_1|التربية الإسلامية - الصف الثامن B
+هدى محمود|Thursday_0|Islamic Education - Grade 9 B
+هدى محمود|الأحد_0|التربية الإسلامية - الصف السابع B
+هدى محمود|الخميس_1|التربية الإسلامية - الصف الثامن B
+هدى محمود|الإثنين_1|التربية الإسلامية - الصف التاسع A
+هدى محمود|Thursday_3|Islamic Education - Grade 9 A
+هدى محمود|الإثنين_0|التربية الإسلامية - الصف السابع B
+هدى محمود|الأحد_4|التربية الإسلامية - الصف التاسع A
+هدى محمود|الإثنين_3|التربية الإسلامية - الصف السابع B
+هدى محمود|Thursday_1|Islamic Education - Grade 8 A
+هدى محمود|الأحد_3|التربية الإسلامية - الصف السابع B
+هدى محمود|الإثنين_2|التربية الإسلامية - الصف الثامن A
+هدى محمود|Thursday_2|Islamic Education - Grade 7 B
+هدى محمود|الخميس_3|التربية الإسلامية - الصف الثامن B
+هدى محمود|الخميس_2|التربية الإسلامية - الصف الثامن B
+هدى محمود|الخميس_4|التربية الإسلامية - الصف التاسع A
+فاطمة كمال|Tuesday_1|TEC - Grade 5 B
+فاطمة كمال|Tuesday_0|TEC - Grade 5 A
+فاطمة كمال|الثلاثاء_3|التقنية - الصف الخامس A
+فاطمة كمال|Monday_1|TEC - Grade 5 A
+فاطمة كمال|الثلاثاء_4|التقنية - الصف الخامس B
+فاطمة كمال|Monday_2|TEC - Grade 6 A
+فاطمة كمال|Monday_0|TEC - Grade 5 B
+فاطمة كمال|Monday_5|TEC - Grade 5 B
+فاطمة كمال|الأربعاء_0|التقنية - الصف الخامس B
+فاطمة كمال|Monday_3|TEC - Grade 5 B
+فاطمة كمال|Wednesday_0|TEC - Grade 5 B
+فاطمة كمال|Monday_4|TEC - Grade 6 A
+فاطمة كمال|Wednesday_1|TEC - Grade 7 A
+فاطمة كمال|الأربعاء_4|التقنية - الصف الخامس B
+فاطمة كمال|Wednesday_2|TEC - Grade 7 A
+فاطمة كمال|الأربعاء_1|التقنية - الصف الخامس A
+فاطمة كمال|Wednesday_3|TEC - Grade 6 A
+فاطمة كمال|الأربعاء_2|التقنية - الصف الخامس A
+فاطمة كمال|Wednesday_4|TEC - Grade 5 A
+فاطمة كمال|Wednesday_5|TEC - Grade 5 B
+فاطمة كمال|الثلاثاء_0|اللغة العربية - الصف الخامس B
+فاطمة كمال|الثلاثاء_2|التقنية - الصف الخامس A
+فاطمة كمال|الإثنين_5|التقنية - الصف الخامس B
+فاطمة كمال|الأحد_2|التقنية - الصف السادس B
+فاطمة كمال|الإثنين_4|التقنية - الصف الخامس A
+فاطمة كمال|الأحد_1|التقنية - الصف السابع A
+فاطمة كمال|الخميس_1|التقنية - الصف السابع A
+فاطمة كمال|الأحد_0|التقنية - الصف السادس A
+فاطمة كمال|الخميس_0|التقنية - الصف السادس B
+فاطمة كمال|الإثنين_1|التقنية - الصف السادس A
+فاطمة كمال|Thursday_3|TEC - Grade 7 A
+فاطمة كمال|Thursday_4|TEC - Grade 5 A
+فاطمة كمال|الإثنين_3|التقنية - الصف السادس A
+فاطمة كمال|الأحد_4|التقنية - الصف الخامس A
+فاطمة كمال|Thursday_1|TEC - Grade 5 A
+فاطمة كمال|الخميس_3|التقنية - الصف السادس A
+فاطمة كمال|Sunday_5|TEC - Grade 7 A
+فاطمة كمال|Sunday_3|TEC - Grade 6 B
+فاطمة كمال|Sunday_4|TEC - Grade 6 A
+فاطمة كمال|Tuesday_5|TEC - Grade 6 B
+فاطمة كمال|Sunday_1|TEC - Grade 5 A
+فاطمة كمال|Tuesday_4|TEC - Grade 5 A
+فاطمة كمال|Sunday_2|TEC - Grade 7 A
+فاطمة كمال|Tuesday_3|TEC - Grade 6 B
+فاطمة كمال|Sunday_0|TEC - Grade 5 B
+فاطمة كمال|Tuesday_2|TEC - Grade 5 B
+وسام عبدالرحمن|Tuesday_1|Art - Grade 8 A
+وسام عبدالرحمن|الثلاثاء_3|الفن - الصف التاسع B
+وسام عبدالرحمن|Monday_1|Art - Grade 8 B
+وسام عبدالرحمن|الثلاثاء_4|الفن - الصف التاسع A
+وسام عبدالرحمن|Monday_2|Art - Grade 9 B
+وسام عبدالرحمن|الثلاثاء_5|الفن - الصف الخامس A
+وسام عبدالرحمن|Monday_0|Art - Grade 9 B
+وسام عبدالرحمن|Monday_5|Art - Grade 5 A
+وسام عبدالرحمن|Monday_3|Art - Grade 8 A
+وسام عبدالرحمن|Monday_4|Art - Grade 5 B
+وسام عبدالرحمن|الأربعاء_3|الفن - الصف الثامن B
+وسام عبدالرحمن|الأربعاء_4|الفن - الصف السادس A
+وسام عبدالرحمن|Wednesday_2|Art - Grade 7 A
+وسام عبدالرحمن|الأربعاء_1|الفن - الصف الخامس B
+وسام عبدالرحمن|Wednesday_3|Art - Grade 7 B
+وسام عبدالرحمن|الأربعاء_2|الدراسات الاجتماعية - الصف الخامس B
+وسام عبدالرحمن|Wednesday_4|Art - Grade 6 B
+وسام عبدالرحمن|Wednesday_5|Art - Grade 5 A
+وسام عبدالرحمن|الثلاثاء_1|الفن - الصف الخامس B
+وسام عبدالرحمن|الثلاثاء_2|الدراسات الاجتماعية - الصف الخامس A
+وسام عبدالرحمن|الإثنين_5|الفن - الصف السادس A
+وسام عبدالرحمن|الأحد_2|الفن - الصف الخامس A
+وسام عبدالرحمن|الإثنين_4|الفن - الصف السادس B
+وسام عبدالرحمن|الأحد_1|الفن - الصف الخامس B
+وسام عبدالرحمن|Thursday_0|Art - Grade 5 B
+وسام عبدالرحمن|الخميس_1|الفن - الصف الخامس A
+وسام عبدالرحمن|الإثنين_1|الدراسات الاجتماعية - الصف السادس B
+وسام عبدالرحمن|Thursday_3|Art - Grade 5 B
+وسام عبدالرحمن|الإثنين_0|الفن - الصف الخامس A
+وسام عبدالرحمن|الأحد_5|الفن - الصف السابع B
+وسام عبدالرحمن|Thursday_4|Art - Grade 6 B
+وسام عبدالرحمن|الأحد_4|الدراسات الاجتماعية - الصف السادس A
+وسام عبدالرحمن|الإثنين_3|الفن - الصف السادس A
+وسام عبدالرحمن|Thursday_1|Art - Grade 6 B
+وسام عبدالرحمن|الأحد_3|الفن - الصف السابع A
+وسام عبدالرحمن|Thursday_2|Art - Grade 7 B
+وسام عبدالرحمن|الخميس_3|الدراسات الاجتماعية - الصف الخامس A
+وسام عبدالرحمن|الخميس_2|الفن - الصف الثامن A
+وسام عبدالرحمن|Sunday_5|Art - Grade 8 B
+وسام عبدالرحمن|Sunday_3|Art - Grade 7 B
+وسام عبدالرحمن|Sunday_4|Art - Grade 9 B
+وسام عبدالرحمن|Sunday_1|Art - Grade 7 A
+وسام عبدالرحمن|Tuesday_5|Art - Grade 5 A
+وسام عبدالرحمن|Sunday_2|Art - Grade 9 A
+وسام عبدالرحمن|Tuesday_4|Art - Grade 9 A
+وسام عبدالرحمن|Tuesday_3|Art - Grade 7 A
+وسام عبدالرحمن|Tuesday_2|Art - Grade 8 A
+وسام عبدالرحمن|Sunday_0|Art - Grade 6 A
+ياسر عبدالله|Tuesday_1|TEC - Grade 9 B
+ياسر عبدالله|Tuesday_0|TEC - Grade 9 A
+ياسر عبدالله|الثلاثاء_3|التقنية - الصف التاسع A
+ياسر عبدالله|Monday_1|TEC - Grade 8 A
+ياسر عبدالله|الثلاثاء_4|التقنية - الصف التاسع B
+ياسر عبدالله|Monday_2|TEC - Grade 8 A
+ياسر عبدالله|الثلاثاء_5|التقنية - الصف الثامن A
+ياسر عبدالله|Monday_0|TEC - Grade 9 B
+ياسر عبدالله|Monday_5|TEC - Grade 9 A
+ياسر عبدالله|Monday_3|TEC - Grade 9 B
+ياسر عبدالله|Wednesday_0|TEC - Grade 9 B
+ياسر عبدالله|Monday_4|TEC - Grade 8 A
+ياسر عبدالله|الأربعاء_3|التقنية - الصف السابع B
+ياسر عبدالله|Wednesday_1|TEC - Grade 7 B
+ياسر عبدالله|Wednesday_2|TEC - Grade 8 B
+ياسر عبدالله|الأربعاء_1|الرياضيات - الصف السابع B
+ياسر عبدالله|Wednesday_3|TEC - Grade 9 A
+ياسر عبدالله|Wednesday_4|TEC - Grade 9 A
+ياسر عبدالله|Wednesday_5|TEC - Grade 7 B
+ياسر عبدالله|الأربعاء_5|التقنية - الصف التاسع A
+ياسر عبدالله|الأحد_2|التقنية - الصف التاسع A
+ياسر عبدالله|الإثنين_5|التقنية - الصف السابع B
+ياسر عبدالله|الأحد_1|التقنية - الصف الثامن A
+ياسر عبدالله|Thursday_0|TEC - Grade 8 A
+ياسر عبدالله|الأحد_5|التقنية - الصف التاسع B
+ياسر عبدالله|الإثنين_0|التقنية - الصف الثامن B
+ياسر عبدالله|Thursday_4|TEC - Grade 9 A
+ياسر عبدالله|الإثنين_3|التقنية - الصف التاسع B
+ياسر عبدالله|الأحد_4|التقنية - الصف الثامن B
+ياسر عبدالله|Thursday_1|TEC - Grade 8 A
+ياسر عبدالله|الأحد_3|الرياضيات - الصف التاسع B
+ياسر عبدالله|Thursday_2|TEC - Grade 8 B
+ياسر عبدالله|Sunday_5|TEC - Grade 8 B
+ياسر عبدالله|Sunday_4|TEC - Grade 9 B
+ياسر عبدالله|Tuesday_5|TEC - Grade 8 A
+ياسر عبدالله|Sunday_1|TEC - Grade 8 B
+ياسر عبدالله|Tuesday_4|TEC - Grade 8 A
+ياسر عبدالله|Sunday_2|TEC - Grade 8 A
+ياسر عبدالله|Tuesday_3|TEC - Grade 7 B
+ياسر عبدالله|Sunday_0|TEC - Grade 7 B
+ياسر عبدالله|Tuesday_2|TEC - Grade 8 B
